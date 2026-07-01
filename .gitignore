@@ -1,0 +1,17 @@
+.venv/
+.build-venv/
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+tests/_sample_output.xlsx
+*_analyzed.xlsx
+.bank_analyzer_translation_cache.json
+.DS_Store
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
